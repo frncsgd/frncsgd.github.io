@@ -1,0 +1,50 @@
+---
+layout: post
+title:  "Utiles en astronomie"
+date:   2025-01-25 23:43:16 +0100
+categories: Utiles
+---
+
+# Météo astronomique
+
+<h2>En premier ce qui nous intéresse c’est la couverture nuageuse prévue par Meteoblue</h2>
+
+![Image]({{ site.baseurl }}/images/meteoblue.jpg)
+
+<a href="https://www.meteoblue.com/fr/meteo/outdoorsports/seeing/saint-maurice-l%e2%80%99exil_france_2978127">Le lien vers MétéoBlue ici</a>
+
+regarder les 3 colonnes « Clouds » qui doivent être idéalement à 0
+
+<h2>et aussi Ventusky</h2>
+
+![Image]({{ site.baseurl }}/images/ventusky.jpg)
+
+<a href="https://www.ventusky.com/?p=45.373;4.751;11&l=clouds-total">Le lien vers Ventusky ici</a>
+
+l’onglet nuages doit  être idéalement à 0%
+
+<h2>et enfin Webastro</h2>
+
+![Image]({{ site.baseurl }}/images/webastro.jpg)
+
+<a href="https://www.webastro.net/meteo/#carte">Le lien vers Webastro ici</a>
+
+
+sélectionner l’onglet « couverture nuageuse » 
+
+
+# Ephémérides astronomiques
+
+Vous trouverez la visibilité des objets astronomiques, lever et coucher pour la commune de Saint Maurice l’Exil sur le site Heavens Above.
+
+Les pages les plus intéressantes sont :
+
+<a href="https://www.heavens-above.com/PassSummary.aspx?satid=25544&lat=45.3971&lng=4.7743&loc=Saint-Maurice-l%27Exil&alt=158&tz=CET">Les heures de passage de la Station Spatiale Internationale</a>
+
+<a href="https://www.heavens-above.com/skychart2.aspx?lat=45.3971&lng=4.7743&loc=Saint-Maurice-l%27Exil&alt=158&tz=CET">La carte du ciel interactive</a>
+
+<a href="https://www.heavens-above.com/moon.aspx?lat=45.3971&lng=4.7743&loc=Saint-Maurice-l%27Exil&alt=158&tz=CET">L’aspect de la Lune et les informations de lever/coucher</a>
+
+<a href="https://www.heavens-above.com/sun.aspx?lat=45.3971&lng=4.7743&loc=Saint-Maurice-l%27Exil&alt=158&tz=CET">Les informations sur le Soleil, l’heure de lever et coucher</a>
+
+<a href="https://www.heavens-above.com/PlanetSummary.aspx?lat=45.3971&lng=4.7743&loc=Saint-Maurice-l%27Exil&alt=158&tz=CET">Où trouver les planètes (rappel : les planètes faciles à trouver sont Vénus, Mars, Jupiter et Saturne)</a> 

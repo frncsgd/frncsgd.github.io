@@ -1,0 +1,22 @@
+---
+layout: post
+title:  "Ateliers"
+date:   2025-01-25 23:43:16 +0100
+categories: Activités
+---
+# Projet premier télescope
+
+
+![Image]({{"/images/bm_sme_janvier2024.jpg",  | relative_url }})
+
+Pour aller plus loin, parcourir <a href='{{ site.baseurl }}/images/presentation_telescope_csao.pdf'>la présentation en PDF, télécharger ici</a>
+
+Quelques photos de la journée « première lumière » du 15 juin 2024
+
+Les membres du club avec les télescopes et leur heureux propriétaires
+
+
+![Image]({{ site.baseurl }}/images/premier_telescope_a.jpg)
+![Image]({{ site.baseurl }}/images/premier_telescope_b.jpg)
+![Image]({{ site.baseurl }}/images/premier_telescope_c.jpg)
+![Image]({{ site.baseurl }}/images/premier_telescope_d.jpg)

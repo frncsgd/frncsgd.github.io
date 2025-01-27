@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="http://localhost:4000/csao38/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/csao38/" rel="alternate" type="text/html" /><updated>2025-01-27T21:50:59+01:00</updated><id>http://localhost:4000/csao38/feed.xml</id><title type="html">Club Samauritain d’Astronomie Orion</title><subtitle>Le CSAO est le club d&apos;astronomie de Saint Maurice l&apos;Exil, situé entre Lyon et Valence dans la Vallée du Rhône.</subtitle><entry><title type="html">Utiles en astronomie</title><link href="http://localhost:4000/csao38/utiles/2025/01/25/utile.html" rel="alternate" type="text/html" title="Utiles en astronomie" /><published>2025-01-25T23:43:16+01:00</published><updated>2025-01-25T23:43:16+01:00</updated><id>http://localhost:4000/csao38/utiles/2025/01/25/utile</id><content type="html" xml:base="http://localhost:4000/csao38/utiles/2025/01/25/utile.html"><![CDATA[<h1 id="météo-astronomique">Météo astronomique</h1>
+
+<h2>En premier ce qui nous intéresse c’est la couverture nuageuse prévue par Meteoblue</h2>
+
+<p><img src="/csao38//images/meteoblue.jpg" alt="Image" /></p>
+
+<p><a href="https://www.meteoblue.com/fr/meteo/outdoorsports/seeing/saint-maurice-l%e2%80%99exil_france_2978127">Le lien vers MétéoBlue ici</a></p>
+
+<p>regarder les 3 colonnes « Clouds » qui doivent être idéalement à 0</p>
+
+<h2>et aussi Ventusky</h2>
+
+<p><img src="/csao38//images/ventusky.jpg" alt="Image" /></p>
+
+<p><a href="https://www.ventusky.com/?p=45.373;4.751;11&amp;l=clouds-total">Le lien vers Ventusky ici</a></p>
+
+<p>l’onglet nuages doit  être idéalement à 0%</p>
+
+<h2>et enfin Webastro</h2>
+
+<p><img src="/csao38//images/webastro.jpg" alt="Image" /></p>
+
+<p><a href="https://www.webastro.net/meteo/#carte">Le lien vers Webastro ici</a></p>
+
+<p>sélectionner l’onglet « couverture nuageuse »</p>
+
+<h1 id="ephémérides-astronomiques">Ephémérides astronomiques</h1>
+
+<p>Vous trouverez la visibilité des objets astronomiques, lever et coucher pour la commune de Saint Maurice l’Exil sur le site Heavens Above.</p>
+
+<p>Les pages les plus intéressantes sont :</p>
+
+<p><a href="https://www.heavens-above.com/PassSummary.aspx?satid=25544&amp;lat=45.3971&amp;lng=4.7743&amp;loc=Saint-Maurice-l%27Exil&amp;alt=158&amp;tz=CET">Les heures de passage de la Station Spatiale Internationale</a></p>
+
+<p><a href="https://www.heavens-above.com/skychart2.aspx?lat=45.3971&amp;lng=4.7743&amp;loc=Saint-Maurice-l%27Exil&amp;alt=158&amp;tz=CET">La carte du ciel interactive</a></p>
+
+<p><a href="https://www.heavens-above.com/moon.aspx?lat=45.3971&amp;lng=4.7743&amp;loc=Saint-Maurice-l%27Exil&amp;alt=158&amp;tz=CET">L’aspect de la Lune et les informations de lever/coucher</a></p>
+
+<p><a href="https://www.heavens-above.com/sun.aspx?lat=45.3971&amp;lng=4.7743&amp;loc=Saint-Maurice-l%27Exil&amp;alt=158&amp;tz=CET">Les informations sur le Soleil, l’heure de lever et coucher</a></p>
+
+<p><a href="https://www.heavens-above.com/PlanetSummary.aspx?lat=45.3971&amp;lng=4.7743&amp;loc=Saint-Maurice-l%27Exil&amp;alt=158&amp;tz=CET">Où trouver les planètes (rappel : les planètes faciles à trouver sont Vénus, Mars, Jupiter et Saturne)</a></p>]]></content><author><name></name></author><category term="Utiles" /><summary type="html"><![CDATA[Météo astronomique]]></summary></entry><entry><title type="html">Bienvenue au CSAO!</title><link href="http://localhost:4000/csao38/accueil/2025/01/25/welcome-to-jekyll.html" rel="alternate" type="text/html" title="Bienvenue au CSAO!" /><published>2025-01-25T23:43:16+01:00</published><updated>2025-01-25T23:43:16+01:00</updated><id>http://localhost:4000/csao38/accueil/2025/01/25/welcome-to-jekyll</id><content type="html" xml:base="http://localhost:4000/csao38/accueil/2025/01/25/welcome-to-jekyll.html"><![CDATA[<h1 id="nous-sommes-un-club-dastronomie-à-saint-maurice-lexil-">Nous sommes un club d’astronomie à Saint Maurice l’Exil …</h1>
+
+<p>Avec plus de 30 adhérents autour de l’agglomération roussillonnaise (Isère Rhodanienne), nous sommes un club de passionnés d’astronomie de tous les âges, tous les niveaux, du débutant au passionné.</p>
+
+<p>Notre plus gros instrument est un Dobson 400mm, nous avons également une lunette de 80 mm motorisée pour la pratique de l’astrophotographie et une lunette solaire.</p>
+
+<p>Autour de cet équipement, nous faisons des soirées d’observation aux alentours de Saint Maurice l’Exil, ou bien des réunions dans notre local une ou deux fois par mois.</p>
+
+<p>Si vous êtes intéressés par notre club, vous pouvez vous abonner à notre page Facebook pour être prévenus de nos soirées ouvertes au public.</p>
+
+<p>Pour toute question, vous pouvez laisser un message par notre formulaire de contact</p>
+
+<p><img src="/csao38//images/30ans.jpg" alt="Image" /></p>
+
+<h1 id="le-projet-phare-du-moment---construction-du-premier-télescope-">Le projet phare du moment : « construction du premier télescope »</h1>
+
+<p>Lancé par Anthony en 2022, le projet est arrivé à sa concrétisation le 15 juin 2024 avec la première lumière des télescopes de nos 6 stagiaires. Vous trouverez plus d’informations sur la page dédiée. Ce projet qui a mobilisé toutes les énergies du club a suscité l’intérêt du Maire de notre Commune, et nos collègues astronomes de la région.</p>
+
+<p>Ces travaux ont également fait l’objet d’un article sur le numéro 130 de la revue « Astrosurf Magazine », page 42 et suivantes.</p>
+
+<p><img src="/csao38//images/t115.jpg" alt="Image" /></p>]]></content><author><name></name></author><category term="accueil" /><summary type="html"><![CDATA[Nous sommes un club d’astronomie à Saint Maurice l’Exil …]]></summary></entry><entry><title type="html">Ateliers</title><link href="http://localhost:4000/csao38/activit%C3%A9s/2025/01/25/ateliers.html" rel="alternate" type="text/html" title="Ateliers" /><published>2025-01-25T23:43:16+01:00</published><updated>2025-01-25T23:43:16+01:00</updated><id>http://localhost:4000/csao38/activit%C3%A9s/2025/01/25/ateliers</id><content type="html" xml:base="http://localhost:4000/csao38/activit%C3%A9s/2025/01/25/ateliers.html"><![CDATA[<h1 id="projet-premier-télescope">Projet premier télescope</h1>
+
+<p><img src="/csao38/images/bm_sme_janvier2024.jpg" alt="Image" /></p>
+
+<p>Pour aller plus loin, parcourir <a href="/csao38//images/presentation_telescope_csao.pdf">la présentation en PDF, télécharger ici</a></p>
+
+<p>Quelques photos de la journée « première lumière » du 15 juin 2024</p>
+
+<p>Les membres du club avec les télescopes et leur heureux propriétaires</p>
+
+<p><img src="/csao38//images/premier_telescope_a.jpg" alt="Image" />
+<img src="/csao38//images/premier_telescope_b.jpg" alt="Image" />
+<img src="/csao38//images/premier_telescope_c.jpg" alt="Image" />
+<img src="/csao38//images/premier_telescope_d.jpg" alt="Image" /></p>]]></content><author><name></name></author><category term="Activités" /><summary type="html"><![CDATA[Projet premier télescope]]></summary></entry><entry><title type="html">Evènements</title><link href="http://localhost:4000/csao38/activit%C3%A9s/2025/01/25/evenements.html" rel="alternate" type="text/html" title="Evènements" /><published>2025-01-25T23:43:16+01:00</published><updated>2025-01-25T23:43:16+01:00</updated><id>http://localhost:4000/csao38/activit%C3%A9s/2025/01/25/evenements</id><content type="html" xml:base="http://localhost:4000/csao38/activit%C3%A9s/2025/01/25/evenements.html"><![CDATA[<h1 id="les-évènements-à-venir-du-csao">Les évènements à venir du CSAO</h1>
+
+<p>Le calendrier 2025 est en cours d’élaboration, voici les premiers éléments :</p>
+
+<p>Nous nous déplacerons le 16 et 17 mai à Saint Albin de Vaulserre pour les interclubs de l’Isère et Savoie organisés par l’association Nuits Magiques.</p>
+
+<p>On The Moon Again : le 14 ou 15 juin 2025 à Saint Maurice l’Exil</p>
+
+<p>Soirée Saint Lazare à Saint Romain de Surieu au mois d’Août</p>
+
+<p>Fête de la Science au mois d’octobre.</p>
+
+<p>Restez connectés ou suivez nous sur notre page Facebook.</p>]]></content><author><name></name></author><category term="Activités" /><summary type="html"><![CDATA[Les évènements à venir du CSAO]]></summary></entry><entry><title type="html">Notre matériel</title><link href="http://localhost:4000/csao38/club/2025/01/25/materiel.html" rel="alternate" type="text/html" title="Notre matériel" /><published>2025-01-25T23:43:16+01:00</published><updated>2025-01-25T23:43:16+01:00</updated><id>http://localhost:4000/csao38/club/2025/01/25/materiel</id><content type="html" xml:base="http://localhost:4000/csao38/club/2025/01/25/materiel.html"><![CDATA[<h1 id="matériel">Matériel</h1>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Un Dobson 400
+
+Une lunette Skywatcher sur monture EQ6
+
+Monture equatoriale avec Newton 100 / 900
+</code></pre></div></div>]]></content><author><name></name></author><category term="Club" /><summary type="html"><![CDATA[Matériel]]></summary></entry><entry><title type="html">Le mot de notre président</title><link href="http://localhost:4000/csao38/club/2025/01/25/mot-president.html" rel="alternate" type="text/html" title="Le mot de notre président" /><published>2025-01-25T23:43:16+01:00</published><updated>2025-01-25T23:43:16+01:00</updated><id>http://localhost:4000/csao38/club/2025/01/25/mot-president</id><content type="html" xml:base="http://localhost:4000/csao38/club/2025/01/25/mot-president.html"><![CDATA[<h1 id="le-mot-de-notre-président">Le mot de notre président</h1>
+
+<p><img src="/csao38//images/fg.png" alt="Image" />
+François GOUYAUD
+Président du CSAO</p>
+
+<p>« Le club Samauritain d’astronomie Orion permet à ses membres de partager leur passion pour l’astronomie. Le club a également pour but de vulgariser cette science qu’est l’astronomie auprès du grand public. Plusieurs animations accessibles à tous sont organisées chaque année comme la nuit des étoiles. »</p>
+
+<p>« J’ai toujours eu les yeux tournés vers le ciel. Tout est parti d’un voyage sur la Lune : la mission Apollo. J’avais suivi cette aventure à la télévision. A l’époque, la diffusion était en noir &amp; blanc. Les missions spatiales m’ont toujours passionné. Quand j’ai eu 17 ans, ma mère m’a offert mon propre télescope. Depuis j’observe le ciel et je le prends en photo. Pour cela, j’ai appris à développer mes propres clichés. L’un d’entre eux a été publié dans le revue Ciel &amp; Espace. Au club, j’ai appris à prévoir la position des astres. Je me suis spécialisé dans l’observation du Soleil. J’observe les éruptions et les taches que cela laisse à sa surface. »</p>
+
+<p>François GOUYAUD</p>]]></content><author><name></name></author><category term="Club" /><summary type="html"><![CDATA[Le mot de notre président]]></summary></entry><entry><title type="html">Notre Club</title><link href="http://localhost:4000/csao38/club/2025/01/25/notre-club.html" rel="alternate" type="text/html" title="Notre Club" /><published>2025-01-25T23:43:16+01:00</published><updated>2025-01-25T23:43:16+01:00</updated><id>http://localhost:4000/csao38/club/2025/01/25/notre-club</id><content type="html" xml:base="http://localhost:4000/csao38/club/2025/01/25/notre-club.html"><![CDATA[<h1 id="lhistoire-du-csao">L’histoire du CSAO</h1>
+
+<p>Le Club Samauritain d’Astronomie Orion (CSAO) a été crée le 6 décembre 1992 par Georges et Suzelle ALEXANDRE, un couple de passionnés par l’astronomie qui voient très loin. Une petite anecdote est arrivée avant la création du club : « Suzelle à l’occasion de sa fête des mères, s’achetait pour se faire plaisir à elle-même une lunette astronomique ! Très vite celle-ci a mobilisé toute la famille et en particulier Georges son mari. Elle se souvient avoir découvert la Lune au travers de cette simple lunette, un émerveillement qui l’a profondément impressionné. » Il faut savoir que dans les années 90, les personnes ayant possibilité d’admirer les astres était peu nombreuses.</p>
+
+<p>Mme &amp; M. Alexandre ont crée le club afin de partager leurs passions de l’astronomie avec d’autre néophytes curieux et ayant soif de découvrir les étoiles, les astres et les planètes. A sa création le club comptait 23 adhérents. Très vite de nombreuses activités ont vu le jour comme : formations pédagogiques, observation du ciel avec les enfants grâce à un télescope mis à disposition par M. Viland du Péage de Roussillon, réalisation d’un luno-phase traduisant toutes les phases de la lune, l’établissement d’une maquette mini-planétaire du système solaire etc. Ils ont également réalisé un voyage au planétarium de St Etienne.
+Le CSAO regroupe maintenant des membres passionnés qui ont permis de fêter ses 30 ans d’existence pour un évènement public. Cet évènement a été organisé dans la Salle Polyvalente Aragon de Saint Maurice l’Exil le week-end du 22 &amp; 23 avril 2023.</p>
+
+<p>Le club a eu 30 ans le 6 décembre 2022</p>
+
+<p><img src="/csao38//images/fondateurs.jpg" alt="Image" />
+A côté de Philippe Genty accompagné de ses 3 adjoints (à gauche), François Gouyaud (président en 2023), Suzelle et Georges Alexandre (fondateurs) et Jean Louis Gulon président pendant une dizaine d’années.</p>]]></content><author><name></name></author><category term="Club" /><summary type="html"><![CDATA[L’histoire du CSAO]]></summary></entry></feed>
