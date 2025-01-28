@@ -8,6 +8,8 @@ categories: Activités
 
 Le calendrier 2025 est en cours d’élaboration, voici les premiers éléments :
 
+Une éclipse de Soleil aura lieu le 29 mars 2025 : début à 11:10:58, maximum à 11:59:04, fin à 12:48:13
+
 Nous nous déplacerons le 16 et 17 mai à Saint Albin de Vaulserre pour les interclubs de l’Isère et Savoie organisés par l’association Nuits Magiques.
 
 On The Moon Again : le 14 ou 15 juin 2025 à Saint Maurice l’Exil
