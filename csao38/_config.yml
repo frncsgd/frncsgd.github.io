@@ -27,6 +27,15 @@ baseurl: "/csao38/_site" # the subpath of your site, e.g. /blogbaseurl: "/csao38
 url: "http://astrosurf.com/csao38" # the base hostname & protocol for your site, e.g. http://example.com
 facebook_username: csao38
 
+minima:
+  social_links:
+    - { platform: facebook,  user_url: "https://facebook.com/csao38"}
+  google_analytics: UA-5986389-7 
+  
+author:
+  name: Club Samauritain d'Astronomie Orion
+  email: "astro.orion.38@gmail.com"
+
 # Build settings
 theme: minima
 plugins:
