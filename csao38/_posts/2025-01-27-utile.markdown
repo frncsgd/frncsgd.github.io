@@ -7,7 +7,7 @@ categories: Utiles
 
 # Météo astronomique
 
-<h2>En premier ce qui nous intéresse c’est la couverture nuageuse prévue par Meteoblue</h2>
+En premier ce qui nous intéresse c’est la couverture nuageuse prévue par Meteoblue
 
 ![Image]({{ site.baseurl }}/images/meteoblue.jpg)
 
@@ -15,7 +15,7 @@ categories: Utiles
 
 regarder les 3 colonnes « Clouds » qui doivent être idéalement à 0
 
-<h2>et aussi Ventusky</h2>
+et aussi Ventusky
 
 ![Image]({{ site.baseurl }}/images/ventusky.jpg)
 
@@ -23,7 +23,7 @@ regarder les 3 colonnes « Clouds » qui doivent être idéalement à 0
 
 l’onglet nuages doit  être idéalement à 0%
 
-<h2>et enfin Webastro</h2>
+et enfin Webastro
 
 ![Image]({{ site.baseurl }}/images/webastro.jpg)
 

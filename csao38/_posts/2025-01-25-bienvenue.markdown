@@ -2,7 +2,7 @@
 layout: post
 title:  "Bienvenue au CSAO !"
 date:   2025-01-25 23:43:16 +0100
-categories: accueil
+categories: Accueil
 ---
 # Nous sommes un club d’astronomie à Saint Maurice l’Exil …
 

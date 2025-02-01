@@ -2,7 +2,7 @@
 layout: post
 title:  "Les photos de nos adhérents"
 date:   2025-01-25 23:43:16 +0100
-categories: Club
+categories: Activités
 ---
 
 | Membre et lien| Aperçu |
