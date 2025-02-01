@@ -22,7 +22,7 @@ Nous nous déplacerons le 16 et 17 mai à **Saint Albin de Vaulserre** pour les 
 
 ---
 
-**Soirée Saint Lazare** à Saint Romain de Surieu au mois d’Août
+**Soirée Saint Lazare** à Saint Romain de Surieu le 23 ou 30 août 
 
 ---
 
