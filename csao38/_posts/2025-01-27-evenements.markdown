@@ -28,5 +28,5 @@ Nous nous déplacerons le 16 et 17 mai à **Saint Albin de Vaulserre** pour les 
 
 **Fête de la Science** au mois d’octobre.
 
-## Restez connectés ou suivez nous sur notre page [Facebook](https://www.facebook/csao38/)
+## Restez connectés ou suivez nous sur notre page [Facebook](https://www.facebook.com/csao38/)
 
