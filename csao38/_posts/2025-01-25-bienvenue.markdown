@@ -4,6 +4,8 @@ title:  "Bienvenue au CSAO !"
 date:   2025-01-25 23:43:16 +0100
 categories: Accueil
 ---
+{{jekyll.environment}}
+
 # Nous sommes un club d’astronomie à Saint Maurice l’Exil …
 
 Avec plus de 30 adhérents autour de l’agglomération roussillonnaise (Isère Rhodanienne), nous sommes un club de passionnés d’astronomie de tous les âges, tous les niveaux, du débutant au passionné.
