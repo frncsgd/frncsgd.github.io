@@ -4,11 +4,12 @@ title:  "Notre matériel"
 date:   2025-01-25 23:43:16 +0100
 categories: Club
 ---
-# Matériel
+- Un Dobson 400 mm que nous avons conçu et construit en interne, utilisé pour l'observation du ciel profond
+![Image]({{ site.baseurl }}/images/T400.jpg)
 
-    Un Dobson 400
+- Une lunette 80mm Skywatcher sur monture EQ6 pour l'astrophoto
+![Image]({{ site.baseurl }}/images/L80.jpg)
 
-    Une lunette Skywatcher sur monture EQ6
-
-    Monture equatoriale avec Newton 100 / 900
+- Une lunette solaire 40mm PST pour observer les protubérances solaires<br>
+![Image]({{ site.baseurl }}/images/PST.jpg)
 

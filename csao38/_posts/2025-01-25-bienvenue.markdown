@@ -18,6 +18,12 @@ Pour toute question, vous pouvez laisser un message par notre formulaire de cont
 
 ![Image]({{ site.baseurl }}/images/30ans.jpg)
 
+Notre club est associé avec les clubs d'astronomie des départements de l'Isère  et Savoie à travers le groupement Constellation 738. <br>
+![Image]({{ site.baseurl }}/images/constellation_738.jpg)<br>
+Ce groupement nous permet d'échanger nos expériences et de nous retrouver ensemble aux interclubs.
+
+Certains de nos membres participent aux évènements régionaux : [rencontres astronomiques du Printemps](https://astrorap.fr), [3 Nuits sur Mars](https://www.clubastromars.org) , etc...
+
 # Le projet phare du moment : « construction du premier télescope »
 
 Lancé par Anthony en 2022, le projet est arrivé à sa concrétisation le 15 juin 2024 avec la première lumière des télescopes de nos 6 stagiaires. Vous trouverez plus d’informations sur la page dédiée. Ce projet qui a mobilisé toutes les énergies du club a suscité l’intérêt du Maire de notre Commune, et nos collègues astronomes de la région.
