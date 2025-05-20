@@ -8,7 +8,7 @@ categories: Club
 ![Image]({{ site.baseurl }}/images/T400.jpg)
 
 - Une lunette 80mm Skywatcher sur monture EQ6 pour l'astrophoto
-![Image]({{ site.baseurl }}/images/L80.jpg)
+![Image]({{ site.baseurl }}/images/L80.JPG)
 
 - Une lunette solaire 40mm PST pour observer les protubérances solaires<br>
 ![Image]({{ site.baseurl }}/images/PST.jpg)
