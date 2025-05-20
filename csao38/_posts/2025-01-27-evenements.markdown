@@ -4,29 +4,21 @@ title:  "Evènements"
 date:   2025-01-25 23:43:16 +0100
 categories: Activités
 ---
-# Les évènements à venir du CSAO
+# Les évènements à venir du CSAO (mise à jour du 20 mai 2025)
 
-Le calendrier 2025 est en cours d’élaboration, voici les premiers éléments :
+**Prochain évènement organisé par le CSAO : On The Moon Again**
 
-**Une éclipse de Soleil** aura lieu le 29 mars 2025 : début à 11:10:58, maximum à 11:59:04, fin à 12:48:13 (heure locale)\
+Le vendredi 6 juin, nous participons à la manifestation nationale pilotée par la Société Française d’Astronomie. A partir de 20h30 vers le local du club situé 5-7 Impasse Jack Ralite à Saint Maurice l’Exil, nous observerons la Lune. Nous distribuerons des cartes de la Lune. Si vous êtes possesseurs d’un instrument astronomique, amenez le !
 
-![Image]({{ site.baseurl }}/images/eclipse20250329.jpg)
-
----
-
-Nous nous déplacerons le 16 et 17 mai à **Saint Albin de Vaulserre** pour les interclubs de l’Isère et Savoie organisés par l’association Nuits Magiques.
+![Image]({{ site.baseurl }}/images/OnTheMoonAgain final A2_2025 v2B-SAF.jpg)<br>
 
 ---
 
-**On The Moon Again** : le 14 ou 15 juin 2025 à Saint Maurice l’Exil
+**Soirée Saint Lazare** à Saint Romain de Surieu le 30 août 
 
 ---
 
-**Soirée Saint Lazare** à Saint Romain de Surieu le 23 ou 30 août 
 
----
-
-**Fête de la Science** au mois d’octobre.
 
 ## Restez connectés ou suivez nous sur notre page [Facebook](https://www.facebook.com/csao38/)
 

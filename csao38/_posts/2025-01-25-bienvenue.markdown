@@ -4,6 +4,15 @@ title:  "Bienvenue au CSAO !"
 date:   2025-01-25 23:43:16 +0100
 categories: Accueil
 ---
+
+**Prochain évènement organisé par le CSAO : On The Moon Again**
+
+Le vendredi 6 juin, nous participons à la manifestation nationale pilotée par la Société Française d’Astronomie. A partir de 20h30 vers le local du club situé 5-7 Impasse Jack Ralite à Saint Maurice l’Exil, nous observerons la Lune. Nous distribuerons des cartes de la Lune. Si vous êtes possesseurs d’un instrument astronomique, amenez le !
+
+![Image]({{ site.baseurl }}/images/OnTheMoonAgain final A2_2025 v2B-SAF.jpg)<br>
+
+---
+
 # Nous sommes un club d’astronomie à Saint Maurice l’Exil …
 
 Avec plus de 30 adhérents autour de l’agglomération roussillonnaise (Isère Rhodanienne), nous sommes un club de passionnés d’astronomie de tous les âges, tous les niveaux, du débutant au passionné.
