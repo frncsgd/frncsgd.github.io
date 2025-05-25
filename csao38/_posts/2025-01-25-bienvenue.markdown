@@ -7,9 +7,11 @@ categories: Accueil
 
 # Prochain évènement organisé par le CSAO : On The Moon Again
 
-Le vendredi 6 juin, nous participons à la manifestation nationale pilotée par la Société Française d’Astronomie. A partir de 20h30, lieu à définir à Saint Maurice l’Exil, nous observerons la Lune. Nous distribuerons des cartes de la Lune. Si vous êtes possesseurs d’un instrument astronomique, amenez le !
+Le vendredi 6 juin, nous participons à la manifestation nationale pilotée par la Société Française d’Astronomie. A partir de 20h30, derrière la salle raquettes à l’entrée du parking Aqualone (rue Victor Renelle, plan ci-dessous) à Saint Maurice l’Exil, nous observerons la Lune. Nous distribuerons des cartes de la Lune. Si vous êtes possesseurs d’un instrument astronomique, amenez le !Le vendredi 6 juin, nous participons à la manifestation nationale pilotée par la Société Française d’Astronomie. A partir de 20h30, lieu à définir à Saint Maurice l’Exil, nous observerons la Lune. Nous distribuerons des cartes de la Lune. Si vous êtes possesseurs d’un instrument astronomique, amenez le !
 
 ![Image]({{ site.baseurl }}/images/OnTheMoonAgain final A2_2025 v2B-SAF.jpg)<br>
+
+![Image]({{ site.baseurl }}/images/aqualone.jpg)<br>
 
 ---
 
