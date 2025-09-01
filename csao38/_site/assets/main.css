@@ -14,8 +14,10 @@ dl, dd, ol, ul, figure {
 body {
   font: 400 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
   color: #111;
-  /*background-color: #fdfdfd;*/
-  background-image: url('orionback.gif');
+  background-color: #fdfdfd;
+  /* ne fonctionne pas !
+  background-image: url('{{ site.baseurl }}//assets/orionback.gif');
+  */
   -webkit-text-size-adjust: 100%;
   -webkit-font-feature-settings: "kern" 1;
   -moz-font-feature-settings: "kern" 1;
@@ -612,7 +614,7 @@ table td {
 }
 .highlight .se {
   color: #d14;
-}
+}background
 .highlight .sh {
   color: #d14;
 }
