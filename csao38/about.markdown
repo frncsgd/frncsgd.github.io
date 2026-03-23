@@ -33,6 +33,3 @@ Notre site internet est hébergé par :
   </tbody>
  </table>
  
- 
-
-
