@@ -1,10 +1,24 @@
 ---
 layout: post
-title:  "Ateliers"
+title:  "Nous avons 3 ateliers actifs"
 date:   2025-01-25 23:43:16 +0100
 categories: Activités
 ---
-# Projet premier télescope
+En plus de nos réunions mensuelles et soirées d'observations, nous avons des groupes autononomes sur un centre d'intérêt. 
+
+# Atelier Jeunes
+
+Avec Tania les samedi après-midi, nos astronomes juniors s'initient à l'astronomie et aux sciences associées. Au local, à la médiathèque, en extérieur.
+
+# Projet radioastronomie
+
+Piloté par Didier et Sébastien, le groupe a commencé avec une parabole de télé satellite pour capter les ondes du Soleil. Il a commencé avec le fer à souder pour modifier les récepteurs de signaux.
+
+# Projet astrophoto
+
+Avec le matériel du club, tests de différentes configurations pour prendre des photos astronomiques. L'objectif de 2026 est de maitriser le visuel assisté pour nos soirées publiques.
+
+# Projet premier télescope (pas d'activité en 2026)
 
 
 ![Image]({{"/images/bm_sme_janvier2024.jpg"| relative_url }})

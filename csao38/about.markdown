@@ -24,7 +24,7 @@ Notre site internet est hébergé par :
   <tbody>
     <tr align="center">
       <td colspan="2" rowspan="1" style="vertical-align: top;"><span style="color: red;">
-      CE SITE N'EST PLUS MAINTENU DEPUIS JUILLET<br>
+      CE SITE N'EST PLUS MAINTENU DEPUIS JUILLET 2024<br>
       MERCI DE VOUS DIRIGER VERS NOTRE NOUVEAU SITE INTERNET : </span><br>
       
       <a style="color: red;" href="https://csao38.wordpress.com/" target="_blank">https://csao38.wordpress.com/</a><br>
