@@ -23,9 +23,15 @@
 title: Club Samauritain d'Astronomie Orion
 email: astro.orion.38@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Le CSAO est le club d'astronomie de Saint Maurice l'Exil, situé entre Lyon et Valence dans la Vallée du Rhône.
-#baseurl: "/csao38/_site" # the subpath of your site, e.g. /blogbaseurl: "/csao38/_site" # the subpath of your site, e.g. /blog    SITE ASTROSURF
-baseurl: "/csao38/" # the subpath of your site, e.g. /blog   SITE LOCALHOST
+  Le CSAO, club samauritain d'astronomie Orion, est le club d'astronomie de Saint Maurice l'Exil, situé entre Lyon et Valence dans la Vallée du Rhône.
+# Option 1: Pour le site en ligne (Astrosurf)
+baseurl: "/csao38"
+url: "http://astrosurf.com"
+
+# Option 2: Pour le développement local (Localhost)
+# baseurl: ""
+# url: "http://localhost:4000"
+# ------------------------------
 
 url: "http://astrosurf.com/csao38" # the base hostname & protocol for your site, e.g. http://example.com
 facebook_username: csao38
@@ -49,7 +55,7 @@ categories-order:
  - Médias
  - Utiles
  - Adherents
- 
+ - Eclipses
 
 # Build settings
 theme: minima
