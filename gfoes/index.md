@@ -8,7 +8,7 @@ updated: "2026-12-15"
 > **Cycle solaire 25 en cours — En phase décroissante**  
 > *Mise à jour du {{ page.updated }}*
 
-[![Moyenne Annuelle Mobile Nombre de Wolf](graph_wolf/anneliss.jpg)](graph_wolf/anneliss.jpg)
+[![Moyenne Annuelle Mobile Nombre de Wolf](graph_wolf/anneliss.jpg)](graph_wolf/anneliss.jpg){: .img-full }
 
 [Commentaires sur les moyennes annuelles mobiles et tous nos graphiques](graph_wolf/anneliss.htm)
 

@@ -1,0 +1,154 @@
+
+/* =========================================
+   STYLE GENERAL GFOES
+   ========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+body {
+    background-color: rgb(255, 204, 153);
+    font-family: Verdana, sans-serif;
+    font-size: 100%;
+    padding: 10px;
+}
+
+/* =========================================
+   TITRES
+   ========================================= */
+
+h1 {
+    font-size: 200%;
+    color: navy;
+    text-align: center;
+}
+
+h2 {
+    font-size: 150%;
+    color: red;
+    padding-left: 15px;
+}
+
+h3 {
+    font-size: 90%;
+    color: red;
+    padding-right: 15px;
+}
+
+/* =========================================
+   TEXTES
+   ========================================= */
+
+p, ul, li, td {
+    color: black;
+}
+
+a:link {
+    color: green;
+    text-decoration: underline;
+}
+
+a:visited {
+    color: gray;
+}
+
+a:hover {
+    color: red;
+    text-decoration: none;
+}
+
+a:active, a:focus {
+    color: red;
+}
+
+/* =========================================
+   IMAGES RESPONSIVE
+   ========================================= */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* =========================================
+   TABLEAUX
+   ========================================= */
+
+table {
+    max-width: 100%;
+}
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* =========================================
+   TABLETTES
+   ========================================= */
+
+@media screen and (max-width: 900px) {
+
+    body {
+        padding: 8px;
+    }
+
+    h1 {
+        font-size: 170%;
+    }
+
+    h2 {
+        font-size: 130%;
+    }
+}
+
+/* =========================================
+   SMARTPHONES
+   ========================================= */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 5px;
+        font-size: 90%;
+    }
+
+    h1 {
+        font-size: 140%;
+    }
+
+    h2 {
+        font-size: 120%;
+        padding-left: 5px;
+    }
+
+    h3 {
+        font-size: 95%;
+    }
+
+    p, td {
+        font-size: 95%;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    table {
+        width: 100%;
+    }
+	
+	.img-full {
+  width: 100%;
+  height: auto;
+}
+
+}
