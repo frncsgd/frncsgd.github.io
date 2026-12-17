@@ -10,7 +10,7 @@ updated: "2026-12-15"
 
 [![Moyenne Annuelle Mobile Nombre de Wolf](graph_wolf/anneliss.jpg)](graph_wolf/anneliss.jpg){: .img-full }
 
-[Commentaires sur les moyennes annuelles mobiles et tous nos graphiques](graph_wolf/anneliss.htm)
+[Commentaires sur les moyennes annuelles mobiles et tous nos graphiques](anneliss)
 
 ---
 
