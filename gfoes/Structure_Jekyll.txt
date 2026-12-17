@@ -1,0 +1,25 @@
+gfoes-jekyll/
+├── _config.yml
+├── _data/
+│   ├── navigation.yml
+│   ├── contributeurs.csv       # Données extraites de contributeurs.html
+│   └── ephem_2026.csv          # Données combinées P, b0, l0, parallaxe, CRN
+├── _layouts/
+│   └── default.html
+├── assets/
+│   ├── css/style.css
+│   └── images/
+│       ├── logogfoes.png
+│       └── mailfg.gif
+├── index.md
+├── present.md
+├── documents.md
+├── syntheses.md
+├── contributeurs.md
+├── liensun.md
+├── ephem.md
+├── ephmcrn.md
+├── ephmpbl.md
+├── ephmparall.md
+├── lexique.md
+└── wdescript.md

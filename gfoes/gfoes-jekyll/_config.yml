@@ -1,0 +1,9 @@
+title: "GFOES — Commission Nombre de Wolf et A"
+description: "Réseau francophone d'observateurs du Soleil en lumière blanche."
+lang: fr
+baseurl: "" # Ex: "/gfoes" si hébergé dans un sous-dossier GitHub Pages
+url: "https://astrosurf.com/gfoes"
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false

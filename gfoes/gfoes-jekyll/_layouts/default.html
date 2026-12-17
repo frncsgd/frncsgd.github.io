@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ page.title }} | {{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EZ6SEE4QZH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-EZ6SEE4QZH');
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <img src="{{ '/assets/images/logogfoes.png' | relative_url }}" alt="Logo GFOES" width="120">
+    <div>
+      <h1>Commission Nombre de Wolf et A du GFOES</h1>
+      <p>Un réseau francophone d'observateurs du Soleil en lumière blanche</p>
+    </div>
+  </header>
+
+  <nav class="site-nav">
+    {% for item in site.data.navigation %}
+      <a href="{{ item.url | relative_url }}" {% if page.url == item.url %}class="active"{% endif %}>{{ item.title }}</a>
+    {% endfor %}
+  </nav>
+
+  <main class="content">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <p>Site hébergé gratuitement par Astrosurf et sa <a href="http://www.astrosurf.com/store/product/17-abonnement-france-et-dom-tom-pour-1-an-et-6-num%C3%A9ros/" target="_blank" rel="noopener">revue Astrosurf Magazine</a>.</p>
+    <p><a href="{{ '/' | relative_url }}">Retour à la page d'accueil</a></p>
+  </footer>
+</body>
+</html>
