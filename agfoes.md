@@ -7,7 +7,7 @@ title: "GFOES : Nombre A"
 
 ## Dernière mise à jour : 4 Décembre 2026
 
-Tendance actuelle : <img src="baissanim.gif" width="64" height="48" alt="Tendance actuelle : en baisse" style="vertical-align: middle;">
+Tendance actuelle : <img src="assets/images/baissanim.gif" width="64" height="48" alt="Tendance actuelle : en baisse" style="vertical-align: middle;">
 
 Ci-dessous les moyennes mensuelles brutes pour chaque mois depuis octobre 1992, cliquer sur la case correspondante pour avoir les détails du mois.
 
@@ -53,7 +53,7 @@ Ci-dessous les moyennes mensuelles brutes pour chaque mois depuis octobre 1992, 
 
 </div>
 
-[Cliquer ici pour visualiser le graphique.](graph_wolf/agraphe.htm)
+[Cliquer ici pour visualiser le graphique.](agraphe)
 
 ## Ci-dessous les moyennes annuelles mobiles de chaque mois.
 
@@ -98,4 +98,4 @@ Ci-dessous les moyennes mensuelles brutes pour chaque mois depuis octobre 1992, 
 
 </div>
 
-[Retour Page Commission Nombre de Wolf et A](wolf-a.htm)
+[Retour Page Commission Nombre de Wolf et A](wolf-a)

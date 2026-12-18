@@ -60,7 +60,7 @@ Ci-dessous les moyennes mensuelles brutes pour chaque mois depuis 1985, cliquer 
 
 </div>
 
-[Cliquer ici pour visualiser le graphique des moyennes mensuelles.](graph_wolf/mensuell.html)
+[Cliquer ici pour visualiser le graphique des moyennes mensuelles.](mensuell)
 
 ## Ci-dessous les moyennes annuelles mobiles de chaque mois.
 
@@ -115,12 +115,12 @@ Ci-dessous les moyennes mensuelles brutes pour chaque mois depuis 1985, cliquer 
 
 ### Cliquer pour visualiser
 
-- [graphique moyennes annuelles mobiles](graph_wolf/anneliss).
-- [détail des 12 dernières moyennes annuelles mobiles](graph_wolf/last12).
+- [graphique moyennes annuelles mobiles](anneliss).
+- [détail des 12 dernières moyennes annuelles mobiles](last12).
 - Autres graphiques :
-  - [jours=0](graph_wolf/jours0),
-  - [combinaison annuelle mobile+mensuelle](graph_wolf/combine).
-  - [moyennes par rotation synodique (CRN)](graph_wolf/rotasyno).
+  - [jours=0](jours0),
+  - [combinaison annuelle mobile+mensuelle](combine).
+  - [moyennes par rotation synodique (CRN)](rotasyno).
 
 [Glossaire](wdescript)
 

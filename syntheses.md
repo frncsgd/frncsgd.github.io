@@ -8,6 +8,8 @@ description: "Le Groupement Français pour l'Observation et l'Etude du Soleil es
 
 ## LES COMMENTAIRES MENSUELS DE NOS OBSERVATIONS
 
+[Retour à la page d'accueil](index)
+
 ### Janvier 2026
 
 La couverture du mois a été compliquée pour tout le monde, nous avons malgré tout couvert 26 jours pour le Wolf et 27 jours pour le A.
@@ -900,4 +902,4 @@ Il s'agit du plus long minimum depuis le début de l'ère spatiale. Il y a 100 a
 
 Voir plus d'infos dans l'article suivant : <http://www.cidehom.com/science_at_nasa.php?_a_id=349> Bref, on n'est pas habitué à ce calme depuis que nous observons, mais ça s'est déjà connu avant que l'on soit né...
 
-[Retour à la page d'accueil](index.html)
+[Retour à la page d'accueil](index)
