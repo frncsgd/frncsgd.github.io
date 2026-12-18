@@ -24,7 +24,7 @@ updated: "2026-12-15"
 * [Liens traitant du Soleil et du nombre relatif de Wolf](liensun)
 * [Éphémérides solaires](ephem)
 * [Contributeurs (1985 à 2025)](contributeurs)
-* [Lexique d'astronomie solaire](lexique) & [Index des termes Nombre de Wolf](wdescript)
+* [Index des termes Nombre de Wolf](wdescript)
 
 ---
 

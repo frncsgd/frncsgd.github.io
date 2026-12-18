@@ -11,7 +11,7 @@ Graphique représentant notre moyenne annuelle mobile totale, et sur les deux h�
 
 <div style="text-align: center;" markdown="1">
 
-[![Cliquer sur l'image pour agrandir](graph_wolf/anneliss.jpg)](graph_wolf/anneliss.jpg){: .img-full }
+[![Cliquer sur l'image pour agrandir](assets/images/anneliss.jpg)](assets/images/anneliss.jpg){: .img-full }
 
 </div>
 
@@ -53,7 +53,7 @@ Autres graphiques :
 | [Moyennes mensuelles](mensuell) | [Annuelles mobiles](anneliss) | [Annuelles mobiles+mensuelles](combine) |
 | [Par rotation synodique](rotasyno) | [Jours où Nombre Wolf=0](jours0) | [Nombre A](agraphe) |
 
-[Retour détails nombre de Wolf](../wgfoes.htm)
+[Retour détails nombre de Wolf](wgfoes)
 
 [Retour Page Commission Nombre de Wolf et A](wolf-a)
 

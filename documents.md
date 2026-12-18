@@ -12,4 +12,6 @@ La saisie s'effectue par le portail **Wolf.Solar** conçu par notre collègue Ar
 
 Le mode d'emploi est à télécharger [depuis ce lien (PDF)](wolfsolar/ModeOp_WolfSolar.pdf).
 
-![Page d'accueil Wolf.Solar](wolfsolar/page_wolfsolar.jpg)
+![Lien Page d'accueil Wolf.Solar ici](wolfsolar/page_wolfsolar.jpg)
+
+[Retour à la page d'accueil](index)

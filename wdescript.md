@@ -46,9 +46,9 @@ title: Index des termes utilisés pour le nombre de Wolf
 ## K
 
 **K (coefficient)**
-: Permet de déterminer la qualité d'un observateur du GFOES par rapport aux chiffres étalons du SIDC :
-  $$K = \frac{\sum W_{\text{SIDC}}}{\sum W_{\text{observateur}}}$$
-  calculé sur 6 mois ou 1 an (idéalement proche de 1). Le GFOES calcule son nombre de Wolf avec et sans le coefficient $K$.
+Ce nombre permet de déterminer la qualité d'un observateur du GFOES, par rapport aux chiffres étalons du SIDC. Il est déterminé par (Total des nombres de Wolf SIDC pour les jours observés par l'observateur)/(Total des nombres de Wolf de l'observateur) sur une période de 6 mois ou un an. L'idéal est que ce nombre soit égal à 1. Les écarts sont dûs à l'instrument, aux conditions d'observations (transparence, turbulence....) et à la vue de l'observateur. Le coefficient K de chaque observateur varie d'une année à l'autre.
+
+Le GFOES calcule son nombre de Wolf de deux manières : avec et sans le coefficient K. Les deux nombres obtenus n'ont pas des écarts trop importants.
 
 ## N
 
@@ -73,15 +73,22 @@ title: Index des termes utilisés pour le nombre de Wolf
 ## W
 
 **Wolf (Nombre de Wolf)**
-: Calculé suivant la formule :
-  $$W = k(10g + t)$$
-  avec $g$ = nombre de groupes de taches, $t$ = nombre de taches individuelles, et $k$ = coefficient de l'observateur.
 
-**Wnord / Wsud**
-: Nombre de Wolf moyen pour l'hémisphère Nord / Sud du Soleil (sans coeff. $K$).
+Il est calculé suivant la formule W=k(10g+t) avec
+    g : Nombre de groupes de taches observés 
+    t : Nombre de taches observées 
+    k: coefficient K de l'observateur
 
-**Wtotal**
-: Nombre de Wolf moyen sur les 2 hémisphères du Soleil (sans coeff. $K$).
+ **Wnord** 
+Nombre de Wolf moyen pour l'hémisphère Nord du Soleil (sans coeff.K).
 
-**WK**
-: Nombre de Wolf moyen sur les 2 hémisphères du Soleil avec application du coefficient $K$ des observateurs.
+  **Wsud** 
+Nombre de Wolf moyen pour l'hémisphère Sud du Soleil (sans coeff K).
+
+ **Wtotal**
+Nombre de Wolf moyen sur les 2 hémisphères du Soleil (sans coeff K).
+
+   **WK**
+   Nombre de Wolf moyen sur les 2 hémisphères du Soleil avec application du coefficient K des observateurs.
+
+   [Retour à la page d'accueil](index)

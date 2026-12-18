@@ -21,3 +21,6 @@ title: Éphémérides — Rotations Synodiques 2026
 | 2317 | 23/10/2026 | 07:37:36 |
 | 2318 | 19/11/2026 | 14:54:27 |
 | 2319 | 16/12/2026 | 22:31:49 |
+
+[Retour à la page des éphémérides](ephem)
+[Retour à la page d'accueil](index)

@@ -83,6 +83,7 @@ img {
 
 table {
     max-width: 100%;
+    border-collapse: collapse;
 }
 
 .table-responsive {
@@ -149,6 +150,12 @@ table {
 	.img-full {
   width: 100%;
   height: auto;
+}
+
+
+th, td {
+  border: 1px solid #0e0101;
+  padding: 4px 8px;
 }
 
 }

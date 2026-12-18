@@ -53,12 +53,10 @@
 
 <h2 id="k">K</h2>
 
-<dl>
-  <dt><strong>K (coefficient)</strong></dt>
-  <dd>Permet de déterminer la qualité d’un observateur du GFOES par rapport aux chiffres étalons du SIDC :
-\(K = \frac{\sum W_{\text{SIDC}}}{\sum W_{\text{observateur}}}\)
-calculé sur 6 mois ou 1 an (idéalement proche de 1). Le GFOES calcule son nombre de Wolf avec et sans le coefficient $K$.</dd>
-</dl>
+<p><strong>K (coefficient)</strong>
+Ce nombre permet de déterminer la qualité d’un observateur du GFOES, par rapport aux chiffres étalons du SIDC. Il est déterminé par (Total des nombres de Wolf SIDC pour les jours observés par l’observateur)/(Total des nombres de Wolf de l’observateur) sur une période de 6 mois ou un an. L’idéal est que ce nombre soit égal à 1. Les écarts sont dûs à l’instrument, aux conditions d’observations (transparence, turbulence….) et à la vue de l’observateur. Le coefficient K de chaque observateur varie d’une année à l’autre.</p>
+
+<p>Le GFOES calcule son nombre de Wolf de deux manières : avec et sans le coefficient K. Les deux nombres obtenus n’ont pas des écarts trop importants.</p>
 
 <h2 id="n">N</h2>
 
@@ -90,18 +88,26 @@ calculé sur 6 mois ou 1 an (idéalement proche de 1). Le GFOES calcule son nomb
 
 <h2 id="w">W</h2>
 
-<dl>
-  <dt><strong>Wolf (Nombre de Wolf)</strong></dt>
-  <dd>Calculé suivant la formule :
-\(W = k(10g + t)\)
-avec $g$ = nombre de groupes de taches, $t$ = nombre de taches individuelles, et $k$ = coefficient de l’observateur.</dd>
-  <dt><strong>Wnord / Wsud</strong></dt>
-  <dd>Nombre de Wolf moyen pour l’hémisphère Nord / Sud du Soleil (sans coeff. $K$).</dd>
-  <dt><strong>Wtotal</strong></dt>
-  <dd>Nombre de Wolf moyen sur les 2 hémisphères du Soleil (sans coeff. $K$).</dd>
-  <dt><strong>WK</strong></dt>
-  <dd>Nombre de Wolf moyen sur les 2 hémisphères du Soleil avec application du coefficient $K$ des observateurs.</dd>
-</dl>
+<p><strong>Wolf (Nombre de Wolf)</strong></p>
+
+<p>Il est calculé suivant la formule W=k(10g+t) avec
+    g : Nombre de groupes de taches observés 
+    t : Nombre de taches observées 
+    k: coefficient K de l’observateur</p>
+
+<p><strong>Wnord</strong> 
+Nombre de Wolf moyen pour l’hémisphère Nord du Soleil (sans coeff.K).</p>
+
+<p><strong>Wsud</strong> 
+Nombre de Wolf moyen pour l’hémisphère Sud du Soleil (sans coeff K).</p>
+
+<p><strong>Wtotal</strong>
+Nombre de Wolf moyen sur les 2 hémisphères du Soleil (sans coeff K).</p>
+
+<p><strong>WK</strong>
+   Nombre de Wolf moyen sur les 2 hémisphères du Soleil avec application du coefficient K des observateurs.</p>
+
+<p><a href="index">Retour à la page d’accueil</a></p>
 
   </div>
 </body>

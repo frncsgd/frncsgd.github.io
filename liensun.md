@@ -37,3 +37,6 @@ updated: "2026-12-01"
 * Étude de **Maurice Audejean** sur l'[exploitation des images de SDO en lumière blanche](https://www.astrodejean.fr/observations-et-travaux/exploitation-des-images-de-sdo-en-lumi%C3%A8re-blanche).
 * Article de **Maurice Audejean** sur l'[observation solaire avec le télescope Seestar S50](https://www.astrodejean.fr/observations-et-travaux/observation-solaire-avec-le-t%C3%A9lescope-seestar-s50).
 * Courbe du nombre de Wolf suivie par **François Gouyaud** depuis 1982 : [Album Flickr](https://www.flickr.com/photos/frncs-gd/albums/72157701697979475).
+
+
+[Retour à la page d'accueil](index)

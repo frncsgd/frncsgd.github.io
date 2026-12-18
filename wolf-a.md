@@ -53,7 +53,7 @@ Contributeurs de 1985 à 2025 sur ce [lien](contributeurs).
 
 *b) Présentation :*
 
-![André Philippe observant le soleil avec des lunettes Eclipse](andre.jpg){: style="float: left; margin: 10px; width: 98px; height: 136px;"}
+![André Philippe observant le soleil avec des lunettes Eclipse](assets/images/andre.jpg){: style="float: left; margin: 10px; width: 98px; height: 136px;"}
 
 Contrairement au programme précédent, aucun instrument n'est nécessaire, mis à part un filtre pour se protéger les yeux (négatif de film noir et blanc noirci). Il s'agit ici de compter le nombre de taches visibles à l'oeil nu (avec le filtre). Le nombre relevé donne le nombre "A" comme Auge qui veut dire Oeil en allemand.
 
