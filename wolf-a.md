@@ -11,12 +11,12 @@ description: "Le Groupement Français pour l'Observation et l'Etude du Soleil vo
 <div style="text-align: center;" markdown="1">
 
 *Responsable :* *François GOUYAUD*<br>
-<img style="height: 42px; width: 200px;" alt="" src="mailfg.gif">
+<img style="height: 42px; width: 200px;" alt="" src="assets/images/mailfg.gif">
 
 </div>
 
-[Détails nombre de Wolf](wgfoes.htm) (lire d'abord la présentation qui suit si vous débutez !!!!)<br>
-[Détails nombre A](agfoes.htm) (même remarque que ci-dessus)
+[Détails nombre de Wolf](wgfoes) (lire d'abord la présentation qui suit si vous débutez !!!!)<br>
+[Détails nombre A](agfoes) (même remarque que ci-dessus)
 
 Ce groupe travaille sur deux programmes distincts : nombre de Wolf et [nombre A.](#NBRA)
 
@@ -24,7 +24,7 @@ Ce groupe travaille sur deux programmes distincts : nombre de Wolf et [nombre A.
 
 ### 1 - Suivi du nombre relatif de Wolf :
 
-a) [*lien vers données complètes.*](wgfoes.htm)
+a) [*lien vers données complètes.*](wgfoes)
 
 *b) Présentation :*
 
@@ -42,14 +42,14 @@ W=k \* (10\*g + t)
 
 où g est le nombre de groupes, t le nombre de taches et k un coefficient propre à chaque observateur. Le nombre de Wolf est cyclique sur une période d'environ 11 ans.
 
-Dictionnaire des termes utilisés pour le nombre relatif de Wolf sur ce [lien](wdescript.html)
+Dictionnaire des termes utilisés pour le nombre relatif de Wolf sur ce [lien](wdescript)
 
-Contributeurs de 1985 à 2025 sur ce [lien](contributeurs.html).
+Contributeurs de 1985 à 2025 sur ce [lien](contributeurs).
 
 ### 2 - Suivi du nombre A :
 {: #NBRA}
 
-[*a) Lien vers données complètes.*](agfoes.htm)
+[*a) Lien vers données complètes.*](agfoes)
 
 *b) Présentation :*
 
@@ -61,12 +61,12 @@ Ce programme est très récent, il s'inspire des travaux du groupe germanophone 
 
 Sur un cycle solaire, la variation du nombre A serait identique à celle du nombre de Wolf. Ce programme est très récent pour le GFOES, mais les chiffres de A Netz plus anciens nous le confirment.
 
-Vous pouvez voir sur la page de [graphique](graph_wolf/agraphe.htm) que cette étude est intéressante.
+Vous pouvez voir sur la page de [graphique](agraphe) que cette étude est intéressante.
 
 <div style="clear: both;"></div>
 
-Pour participer à nos travaux, il suffit d'ouvrir un compte gratuit sur le site wolf.solar pour y entrer ses données, [voir sur la page suivante.](documents.html)
+Pour participer à nos travaux, il suffit d'ouvrir un compte gratuit sur le site wolf.solar pour y entrer ses données, [voir sur la page suivante.](documents)
 
-Pour nous contacter : <img style="width: 200px; height: 42px; vertical-align: middle;" alt="" src="mailfg.gif">
+Pour nous contacter : <img style="width: 200px; height: 42px; vertical-align: middle;" alt="" src="assets/images/mailfg.gif">
 
-[Retour à la page d'accueil](index.html)
+[Retour à la page d'accueil](index)

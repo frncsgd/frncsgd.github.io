@@ -16,15 +16,15 @@ updated: "2026-12-15"
 
 ## Données et travaux
 
-* Consulter nos données mensuelles et journalières du **[Nombre de Wolf](wgfoes.htm)** et du **[Nombre A](agfoes.htm)**
-* [Résumés mensuels commentés](syntheses.html)
-* [Qui sommes-nous ?](present.html)
-* [Le groupe de travail « Nombres de Wolf et A »](wolf-a.htm)
-* [Mode opératoire pour participer au groupe de travail](documents.html)
-* [Liens traitant du Soleil et du nombre relatif de Wolf](liensun.html)
-* [Éphémérides solaires](ephem.htm)
-* [Contributeurs (1985 à 2025)](contributeurs.html)
-* [Lexique d'astronomie solaire](lexique.html) & [Index des termes Nombre de Wolf](wdescript.html)
+* Consulter nos données mensuelles et journalières du **[Nombre de Wolf](wgfoes)** et du **[Nombre A](agfoes)**
+* [Résumés mensuels commentés](syntheses)
+* [Qui sommes-nous ?](present)
+* [Le groupe de travail « Nombres de Wolf et A »](wolf-a)
+* [Mode opératoire pour participer au groupe de travail](documents)
+* [Liens traitant du Soleil et du nombre relatif de Wolf](liensun)
+* [Éphémérides solaires](ephem)
+* [Contributeurs (1985 à 2025)](contributeurs)
+* [Lexique d'astronomie solaire](lexique) & [Index des termes Nombre de Wolf](wdescript)
 
 ---
 
