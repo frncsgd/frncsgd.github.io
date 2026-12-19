@@ -57,4 +57,4 @@ Autres graphiques :
 
 [Retour Page Commission Nombre de Wolf et A](wolf-a)
 
-[Retour à la page d'accueil](index.md)
+[Retour à la page d'accueil](index)
