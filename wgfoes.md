@@ -116,7 +116,6 @@ Ci-dessous les moyennes mensuelles brutes pour chaque mois depuis 1985, cliquer 
 ### Cliquer pour visualiser
 
 - [graphique moyennes annuelles mobiles](anneliss).
-- [détail des 12 dernières moyennes annuelles mobiles](last12).
 - Autres graphiques :
   - [jours=0](jours0),
   - [combinaison annuelle mobile+mensuelle](combine).

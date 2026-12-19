@@ -16,7 +16,7 @@ updated: "2026-12-15"
 
 ## Données et travaux
 
-* Consulter nos données mensuelles et journalières du **[Nombre de Wolf](wgfoes)** et du **[Nombre A](agfoes)**
+* Consulter nos données mensuelles et journalières du [Nombre de Wolf](wgfoes) et du [Nombre A](agfoes)
 * [Résumés mensuels commentés](syntheses)
 * [Qui sommes-nous ?](present)
 * [Le groupe de travail « Nombres de Wolf et A »](wolf-a)
